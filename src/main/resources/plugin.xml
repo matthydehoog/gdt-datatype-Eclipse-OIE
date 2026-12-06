@@ -3,7 +3,7 @@
 	<author>X Connections</author>
 	<pluginVersion>1.1.0</pluginVersion>
 	<mirthVersion>4.6.0,4.7.0</mirthVersion>
-	<url>https://x-connections.info</url>
+	<url>https://x-connections.com</url>
 	<description>This plugin provides support for the GDT data type (Geraete-Daten-Traeger, the QMS interface between medical devices and practice systems: sets of lines with a length, a field number and a value).</description>
 	<serverClasses>
 		<string>com.mirth.connect.plugins.datatypes.gdt.server.GDTDataTypeServerPlugin</string>
